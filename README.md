@@ -64,5 +64,98 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-HealthEdge is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://forgeglobal.com/healthedge_stock/
+HealthEdge provides cloud‑based health‑plan administration platforms, offering solutions such as Enduring Edge (BPaaS), Integration Edge (EPaaS), HealthRules Edge, Payment Accuracy Edge, and Risk Adjustment. Their services help insurers improve operational efficiency, accuracy, and compliance while leveraging AI‑driven decision automation. The company serves commercial, government, and dental plans, delivering end‑to‑end processing and analytics for modern health‑care ecosystems.
+
+**Areas:** Claims processing · Health plans · Artificial intelligence · Cloud-native software · Payment accuracy · Care management · Provider data
+
+## HealthEdge on APIs.io
+
+Everything profiled for HealthEdge is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/healthedge/](https://apis.io/providers/healthedge/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [HealthEdge API](https://apis.io/apis/healthedge/healthedge-api/) — HealthEdge provides cloud‑based health‑plan administration platforms. API details are described on the Solutions page.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [HealthEdge Domain Security](https://apis.io/security/healthedge/healthedge-domain-security/)
+- [HealthEdge Trust Center](https://apis.io/security/healthedge/healthedge-trust-center/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://healthedge.com/)
+- [Documentation](https://healthedge.com/solutions/)
+- [API reference](https://healthedge.com/solutions/)
+- [Pricing](https://healthedge.com/lines-of-business/plans-with-home-and-host-capabilities/)
+- [Support](https://healthedge.com/contact-us)
+- [Blog](https://www.healthedge.com/resources/blog-page)
+- [Compliance](https://trust.healthedge.com/)
+- [Privacy policy](https://healthedge.com/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 18.8** — emerging · rubric 0.30.0 · scored 2026-12-03
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 0.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 23.8 |
+| Access clarity | 29.8 |
+
+**Agent readiness 3.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 10.3** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/healthedge/](https://apis.io/providers/healthedge/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for HealthEdge: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/healthedge/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
