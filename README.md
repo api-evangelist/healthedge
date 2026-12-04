@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-HealthEdge provides cloud‑based health‑plan administration platforms, offering solutions such as Enduring Edge (BPaaS), Integration Edge (EPaaS), HealthRules Edge, Payment Accuracy Edge, and Risk Adjustment. Their services help insurers improve operational efficiency, accuracy, and compliance while leveraging AI‑driven decision automation. The company serves commercial, government, and dental plans, delivering end‑to‑end processing and analytics for modern health‑care ecosystems.
+HealthEdge provides cloud‑based health‑plan administration platforms that combine core processing, payment accuracy, risk adjustment, and clinical analytics. Their solutions, such as Enduring Edge (BPaaS) and Integration Edge (EPaaS), help health insurers modernize operations, improve financial outcomes, and embed AI‑driven decision support across workflows. The company serves commercial, government, and dental plans, offering tools for revenue alignment, provider data, and regulatory compliance.
 
-**Areas:** Claims processing · Health plans · Artificial intelligence · Cloud-native software · Payment accuracy · Care management · Provider data
+**Areas:** Health Plans · Core Claims Engine · Payment Accuracy · Clinical · Revenue Align · Provider Atlas · AI Infrastructure · Delivery Models
 
 ## HealthEdge on APIs.io
 
@@ -74,7 +74,7 @@ Everything profiled for HealthEdge is published on APIs.io rather than in this r
 
 ### APIs (1)
 
-- [HealthEdge API](https://apis.io/apis/healthedge/healthedge-api/) — HealthEdge provides cloud‑based health‑plan administration platforms. API details are described on the Solutions page.
+- [HealthEdge API](https://apis.io/apis/healthedge/healthedge-api/) — HealthEdge provides cloud‑based health‑plan administration platforms; API details are not publicly documented.
 
 ### Published properties
 
@@ -92,25 +92,22 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://healthedge.com/)
-- [Documentation](https://healthedge.com/solutions/)
-- [API reference](https://healthedge.com/solutions/)
 - [Pricing](https://healthedge.com/lines-of-business/plans-with-home-and-host-capabilities/)
-- [Support](https://healthedge.com/contact-us)
-- [Blog](https://www.healthedge.com/resources/blog-page)
+- [Support](https://healthedge.com/home/support/)
 - [Compliance](https://trust.healthedge.com/)
-- [Privacy policy](https://healthedge.com/privacy-policy)
+- [Privacy policy](https://www.healthedge.com/privacy-policy/)
 
 ## API Evangelist rating
 
-**Kin Score 18.8** — emerging · rubric 0.30.0 · scored 2026-12-03
+**Kin Score 12.6** — emerging · rubric 0.30.0 · scored 2026-12-03
 
 | Facet | Score |
 |---|---|
 | Discoverability | 64.3 |
 | Contract quality | 0.0 |
-| Contract governance | 16.4 |
+| Contract governance | 0.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 23.8 |
+| Developer ergonomics | 4.8 |
 | Access clarity | 29.8 |
 
 **Agent readiness 3.0** — human-only
@@ -144,7 +141,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 10.3** — Health
+**Regulatory alignment 7.0** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/healthedge/](https://apis.io/providers/healthedge/).
 
